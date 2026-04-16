@@ -1,0 +1,29 @@
+Thumbs.db
+.DS_Store
+.gradle
+build/
+out/
+.idea
+*.iml
+*.ipr
+*.iws
+.project
+.settings
+.classpath
+
+
+# Ignore documentation files
+*.md
+*.txt
+
+# Specific guides
+*_GUIDE.md
+*_REFERENCE.md
+*_START.md
+START_HERE.txt
+
+# Postman collections (optional)
+*postman*.json
+
+# Logs
+*.log
